@@ -2,7 +2,7 @@
 
 A web app that estimates the advertised selling price of a UK vehicle from its make, model, age, mileage and other details.
 
-**Live demo:** _add your Vercel link here_
+**Live demo:** (https://carprice-app.vercel.app/)
 
 ## Overview
 
