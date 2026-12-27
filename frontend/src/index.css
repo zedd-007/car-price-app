@@ -1,0 +1,8 @@
+:root { color-scheme: light dark; font-family: system-ui, sans-serif; }
+main { max-width: 640px; margin: 2rem auto; padding: 0 1rem; }
+form { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; }
+label { display: grid; gap: .3rem; }
+label.check { display: flex; align-items: center; }
+input, select, button { font: inherit; padding: .55rem; }
+button { grid-column: 1 / -1; cursor: pointer; }
+output { display: block; margin-top: 1.5rem; font-size: 2.5rem; font-weight: 700; text-align: center; }
