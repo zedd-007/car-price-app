@@ -12,7 +12,7 @@ model = joblib.load(HERE / "car_price_model.joblib")
 options = json.loads((HERE / "options.json").read_text())
 
 app = FastAPI(title="Car Price API")
-app.add_middleware(CORSMiddleware, allow_origins=os.getenv("ALLOWED_ORIGINS", "http://localhost:5173").split(","),
+app.add_middleware(CORSMiddleware, allow_origins=["*"],
                    allow_methods=["GET", "POST"], allow_headers=["*"])
 
 class Car(BaseModel):
